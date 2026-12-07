@@ -12,7 +12,7 @@
       "devDependencies": {
         "@mswjs/interceptors": "^0.45.10",
         "@types/bun": "^1.4.4",
-        "kvalita": "^1.47.1",
+        "kvalita": "^1.47.2",
         "msw": "^3.0.3",
         "playwright": "^1.64.1",
         "playwright-extra": "^4.3.6",
@@ -563,7 +563,7 @@
 
     "kind-of": ["kind-of@3.2.2", "", { "dependencies": { "is-buffer": "^1.1.5" } }, "sha512-NOW9QQXMoZGg/oqnVNoNTTIFEIid1627WCffUBJEdMxYApq7mNE7CpzucIPc+ZQg25Phej7IJSmX3hO+oblOtQ=="],
 
-    "kvalita": ["kvalita@1.47.1", "", { "peerDependencies": { "@biomejs/biome": "^2.6.10", "@commitlint/cli": "^20.0.0 || ^21.0.0", "@commitlint/config-conventional": "^20.0.0 || ^21.0.0", "conventional-changelog-conventionalcommits": "^10.0.0", "lefthook": "^2.3.1", "semantic-release": "^26.0.0", "typescript": "^6.0.0 || ^7.0.0" } }, "sha512-ooNwYRh84j9nnyW6UnMtmp7A/mEHbWunVK19G6ijwq97vGoy1n9TcxGeASTzG/sXlTC5aXmEriaBknXKPduaBQ=="],
+    "kvalita": ["kvalita@1.47.2", "", { "peerDependencies": { "@biomejs/biome": "^2.6.10", "@commitlint/cli": "^20.0.0 || ^21.0.0", "@commitlint/config-conventional": "^20.0.0 || ^21.0.0", "conventional-changelog-conventionalcommits": "^10.0.0", "lefthook": "^2.3.1", "semantic-release": "^26.0.0", "typescript": "^6.0.0 || ^7.0.0" } }, "sha512-5C47Atb47lUARD3AQ+iFRrmiY9yfG1Mky0SO4BWTh14KHxGeCc738Ur5V+gxWBFx0uu0GAqNgjtXcmMBsoFWBw=="],
 
     "lazy-cache": ["lazy-cache@1.0.4", "", {}, "sha512-RE2g0b5VGZsOCFOCgP7omTRYFqydmZkBwl5oNnQ1lDYC57uyO9KqNnNVxT7COSHTxrRCWVcAVOcbjk+tvh/rgQ=="],
 
