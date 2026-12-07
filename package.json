@@ -47,7 +47,7 @@
   "devDependencies": {
     "@mswjs/interceptors": "^0.45.14",
     "@types/bun": "^1.4.5",
-    "kvalita": "^1.43.0",
+    "kvalita": "^1.47.2",
     "msw": "^3.0.8",
     "playwright": "^1.65.1",
     "playwright-extra": "^4.3.6",
