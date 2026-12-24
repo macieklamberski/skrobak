@@ -1,5 +1,5 @@
-import type { ScrapeStrategy } from './index.js'
 import type { RetryConfig } from './options.js'
+import type { ScrapeStrategy } from './scrape.js'
 
 export type RetryAttemptContext = {
   error: unknown

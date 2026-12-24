@@ -1,8 +1,8 @@
 import { afterAll, afterEach, beforeAll, describe, expect, it } from 'bun:test'
 import { HttpResponse, http } from 'msw'
 import { isPresent } from 'trousse'
-import { setupNetwork } from './mocks.js'
 import { scrapeMany } from './scrapeMany.js'
+import { setupNetwork } from './utils/tests.js'
 
 describe('scrapeMany', () => {
   const server = setupNetwork(

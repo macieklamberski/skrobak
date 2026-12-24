@@ -2,8 +2,8 @@ import type { Browser, BrowserContext, BrowserContextOptions, BrowserType, Page 
 import { chromium, firefox, type PlaywrightExtraClass, webkit } from 'playwright-extra'
 import stealthPlugin from 'puppeteer-extra-plugin-stealth'
 import { decodePercent, parseUrl } from 'trousse'
-import type { BrowserConfig, BrowserEngine, ResourceType } from '../types/browser.js'
-import type { RequestOptions } from '../types/index.js'
+import type { BrowserConfig, BrowserEngine, ResourceType } from './types/browser.js'
+import type { RequestOptions } from './types/scrape.js'
 
 const browsers = new Map<BrowserEngine, Browser>()
 

@@ -1,13 +1,13 @@
 import { describe, expect, it, mock } from 'bun:test'
-import { HttpError } from '../types/error.js'
-import type { RequestOptions, ScrapeConfig } from '../types/index.js'
-import type { ValidateResponseContext } from '../types/validate.js'
+import { HttpError } from './error.js'
 import {
   calculateRetryDelay,
   executeCustomMechanism,
   getRandomFrom,
   withRetry,
 } from './strategy.js'
+import type { RequestOptions, ScrapeConfig } from './types/scrape.js'
+import type { ValidateResponseContext } from './types/validate.js'
 
 describe('calculateRetryDelay', () => {
   describe('exponential backoff', () => {
