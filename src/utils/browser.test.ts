@@ -4,9 +4,7 @@ import type { RequestOptions } from '../types/index.js'
 import { closeAllBrowsers, createContext, getBrowser, parseProxy } from './browser.js'
 
 describe('getBrowser', () => {
-  beforeEach(async () => {
-    await closeAllBrowsers()
-  })
+  beforeEach(async () => await closeAllBrowsers())
 
   it('should create and return a chromium browser', async () => {
     const browser = await getBrowser('chromium')
