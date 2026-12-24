@@ -1,9 +1,11 @@
 import { afterAll, afterEach, beforeAll, describe, expect, it } from 'bun:test'
 import { HttpResponse, http } from 'msw'
 import { sleep } from 'trousse'
-import { HttpError, type RequestOptions, scrape } from './index.js'
-import { closeAllBrowsers, getBrowser } from './utils/browser.js'
-import { setupNetwork } from './utils/mocks.js'
+import { closeAllBrowsers, getBrowser } from './browser.js'
+import { HttpError } from './error.js'
+import { scrape } from './scrape.js'
+import type { RequestOptions } from './types/scrape.js'
+import { setupNetwork } from './utils/tests.js'
 
 describe('scrape', () => {
   const server = setupNetwork(

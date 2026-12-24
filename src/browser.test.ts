@@ -1,7 +1,7 @@
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it } from 'bun:test'
 import type { Browser } from 'playwright'
-import type { RequestOptions } from '../types/index.js'
 import { closeAllBrowsers, createContext, getBrowser, parseProxy } from './browser.js'
+import type { RequestOptions } from './types/scrape.js'
 
 describe('getBrowser', () => {
   beforeEach(async () => await closeAllBrowsers())

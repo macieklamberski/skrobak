@@ -1,10 +1,9 @@
 import { afterAll, afterEach, beforeAll, describe, expect, it, spyOn } from 'bun:test'
 import { HttpResponse, http } from 'msw'
 import { ProxyAgent } from 'undici'
-import { scrape } from '../index.js'
-import type { FetchOptions } from '../types/fetch.js'
-import { composeFetchOptions, isBunRuntime } from './fetch.js'
-import { setupNetwork } from './mocks.js'
+import { scrape } from '../scrape.js'
+import { composeFetchOptions, type FetchOptions, isBunRuntime } from './fetch.js'
+import { setupNetwork } from './tests.js'
 
 describe('isBunRuntime', () => {
   describe('runtime detection', () => {

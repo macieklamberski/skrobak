@@ -1,5 +1,9 @@
 import { ProxyAgent } from 'undici'
-import type { FetchOptions } from '../types/fetch.js'
+
+export type FetchOptions = RequestInit & {
+  proxy?: string
+  dispatcher?: ProxyAgent
+}
 
 export const isBunRuntime = (): boolean => {
   return !!process.versions.bun

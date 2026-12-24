@@ -1,8 +1,15 @@
-import { coerceArray } from 'trousse'
-import { scrape } from '../index.js'
-import type { ScrapeConfig } from '../types/index.js'
-import type { ScrapeManyConfig, ScrapeManyResult, ScrapeManyStats } from '../types/scrapeMany.js'
-import { randomSleep } from './sleep.js'
+import { coerceArray, sleep } from 'trousse'
+import { scrape } from './scrape.js'
+import type { ScrapeConfig } from './types/scrape.js'
+import type { ScrapeManyConfig, ScrapeManyResult, ScrapeManyStats } from './types/scrapeMany.js'
+
+const randomSleep = (minMs: number, maxMs: number): Promise<void> => {
+  const range = maxMs - minMs
+  const random = Math.random()
+  const delay = Math.floor(minMs + range * random * random)
+
+  return sleep(delay)
+}
 
 export const scrapeMany = async <TCustomResponse = unknown>(
   urls: Array<string>,

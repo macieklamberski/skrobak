@@ -1,18 +1,7 @@
 import locales from './locales.json' with { type: 'json' }
-import type { ScrapeConfig } from './types/index.js'
+import { executeStrategy } from './strategy.js'
 import type { ScrapeResult } from './types/result.js'
-import { executeStrategy } from './utils/strategy.js'
-
-export * from './types/browser.js'
-export * from './types/error.js'
-export * from './types/hooks.js'
-export * from './types/index.js'
-export * from './types/options.js'
-export * from './types/result.js'
-export * from './types/scrapeMany.js'
-export * from './types/validate.js'
-export { closeAllBrowsers } from './utils/browser.js'
-export { scrapeMany } from './utils/scrapeMany.js'
+import type { ScrapeConfig } from './types/scrape.js'
 
 export const scrape = async <TCustomResponse = unknown>(
   url: string,
